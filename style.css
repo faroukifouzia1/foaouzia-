@@ -889,7 +889,33 @@ section {
   gap: 10px !important;
   row-gap: 10px !important;
 
-/* Base responsive */
+/* 1. Fermer proprement le bloc précédent */
+#experiences .container,
+#experiences .experiences-list,
+.experience-section .container,
+.experiences {
+  gap: 10px !important;
+  row-gap: 10px !important;
+}
+
+/* 2. Corrections syntaxe mineures */
+.skill-card h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #060606;
+}
+
+#contact .section-title {
+  font-size: 1.5rem;
+}
+
+#experiences .section-title,
+.experience-section .section-title {
+  font-size: 1.5rem;
+}
+
+/* 3. Base responsive */
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -906,55 +932,101 @@ img {
   height: auto;
 }
 
-/* Corrections spécifiques mobile */
+/* 4. Responsive mobile (écrase les marges/paddings fixes) */
 @media (max-width: 768px) {
-  /* Barre de navigation bordeaux */
-  header, nav, nav ul {
-    width: 100% !important;
-    max-width: 100% !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 8px 12px !important;
-    padding-inline: 10px !important;
+  /* Menu bordeaux */
+  .menu {
+    width: 100%;
+    padding: 8px 10px;
   }
 
-  nav a {
-    font-size: 0.85rem !important;
+  .list {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    padding: 0;
+  }
+
+  .lienMenu {
+    font-size: 0.95rem;
     white-space: nowrap;
   }
 
-  /* Titre de section + "02 Expériences" */
-  .section-header,
-  [class*="header"] {
-    flex-wrap: wrap !important;
-    gap: 6px !important;
+  .lienMenu:hover {
+    font-size: 0.95rem;
   }
 
-  /* Bloc "À propos" et cartes "Expériences" */
-  [class*="grid"],
-  [class*="row"],
-  [class*="container"] {
+  /* Accueil */
+  #Accueil {
+    margin: 32px 16px 0 16px !important;
+    gap: 14px;
+  }
+
+  .info {
+    flex-wrap: wrap;
+  }
+
+  /* Sections formation & expériences */
+  #formation {
+    padding: 40px 16px;
+  }
+
+  #experiences,
+  .experience-section,
+  .experiences {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
     width: 100% !important;
     max-width: 100% !important;
-    grid-template-columns: 1fr !important;
-    padding-inline: 14px !important;
   }
 
-  [class*="card"],
   .experience-card,
-  .timeline-card {
+  .marjane {
+    grid-template-columns: 1fr !important;
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
+    padding: 16px !important;
+    gap: 18px !important;
   }
 
-  [class*="card"] *,
-  .experience-card *,
-  h1, h2, h3, p {
+  .experience-card > *,
+  .experience-info,
+  .experience-tasks,
+  .experience-image {
+    min-width: 0 !important;
     max-width: 100% !important;
-    overflow-wrap: break-word;
-    word-break: normal;
+  }
+
+  .experience-image {
+    height: 220px !important;
+  }
+
+  .year {
+    font-size: 1.1rem;
+    padding: 6px 18px;
+  }
+
+  .experience-info h3 {
+    font-size: 1.25rem;
+  }
+
+  .experience-info h4 {
+    font-size: 1.05rem;
+  }
+
+  /* Titres de section */
+  .section-head,
+  .section-header {
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 24px;
+  }
+
+  /* Cartes projets & compétences */
+  .projects-grid,
+  .project-card,
+  .skills-grid,
+  .contact-links {
+    grid-template-columns: 1fr !important;
   }
 }
