@@ -671,7 +671,7 @@ section {
 
 #contact .section-title {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -900,7 +900,7 @@ section {
 
 /* 2. Corrections syntaxe mineures */
 .skill-card h3 {
-  font-size: 1.35rem;
+  font-size: 1,35rem;
   font-weight: 600;
   margin-bottom: 20px;
   color: #060606;
