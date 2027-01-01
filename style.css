@@ -888,4 +888,15 @@ section {
 .experiences {
   gap: 10px !important;
   row-gap: 10px !important;
+
+
+@media screen and (max-width: 600px) {
+
+    /* Adaptation des éléments pour téléphone */
+
+}
+
+
+
+    
 }
