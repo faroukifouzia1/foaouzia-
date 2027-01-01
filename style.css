@@ -889,14 +889,72 @@ section {
   gap: 10px !important;
   row-gap: 10px !important;
 
-
-@media screen and (max-width: 600px) {
-
-    /* Adaptation des éléments pour téléphone */
-
+/* Base responsive */
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+}
 
+img {
+  max-width: 100%;
+  height: auto;
+}
 
-    
+/* Corrections spécifiques mobile */
+@media (max-width: 768px) {
+  /* Barre de navigation bordeaux */
+  header, nav, nav ul {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 8px 12px !important;
+    padding-inline: 10px !important;
+  }
+
+  nav a {
+    font-size: 0.85rem !important;
+    white-space: nowrap;
+  }
+
+  /* Titre de section + "02 Expériences" */
+  .section-header,
+  [class*="header"] {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+
+  /* Bloc "À propos" et cartes "Expériences" */
+  [class*="grid"],
+  [class*="row"],
+  [class*="container"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-template-columns: 1fr !important;
+    padding-inline: 14px !important;
+  }
+
+  [class*="card"],
+  .experience-card,
+  .timeline-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  [class*="card"] *,
+  .experience-card *,
+  h1, h2, h3, p {
+    max-width: 100% !important;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
 }
